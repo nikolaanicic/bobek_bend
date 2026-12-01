@@ -1,6 +1,6 @@
 /* ===== EDIT THIS BLOCK ONLY ===== */
 const CONFIG = {
-  bandName: "Naziv Benda",
+  bandName: "ORKESTAR BOBE DJOKIĆA",
   contactName: "Ime kontakt osobe",
   phone: "+381 00 000 0000",
   email: "email@example.com",
