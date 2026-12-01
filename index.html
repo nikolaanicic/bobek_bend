@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Naziv Benda – Live music bend za svadbe i žurke</title>
+<meta name="description" content="Live music bend za svadbe, proslave i žurke. Pogledajte slobodne termine i rezervišite datum.">
+<meta property="og:title" content="Naziv Benda – Live music bend">
+<meta property="og:description" content="Live music bend za svadbe, proslave i žurke.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Preskoči na sadržaj</a>
+
+<header class="nav">
+  <a class="nav-logo" href="#top" data-band>Naziv Benda</a>
+  <nav aria-label="Glavni meni">
+    <a href="#o-nama">O nama</a>
+    <a href="#termini">Termini</a>
+    <a href="#video">Video</a>
+    <a href="#galerija">Galerija</a>
+    <a href="#repertoar">Repertoar</a>
+    <a href="#kontakt">Kontakt</a>
+  </nav>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="beams" aria-hidden="true"></div>
+    <div class="hero-inner">
+      <p class="hero-kicker">Live music bend za svadbe i žurke</p>
+      <h1 data-band>Naziv Benda</h1>
+      <p class="hero-sub">Pun podijum od prve do poslednje pesme.</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="#termini">Proveri slobodne termine</a>
+        <a class="btn btn-ghost" href="#video">Pogledaj video</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="o-nama" class="section">
+    <div class="wrap two-col">
+      <div>
+        <h2>Ko smo</h2>
+        <p>Ovde napišite 2–3 rečenice o bendu: koliko članova ima, koliko godina svira i na kakvim proslavama nastupa.</p>
+        <p>Ovde opišite šta vas izdvaja: oprema, ozvučenje, rasveta, držanje na sceni i odnos prema gostima.</p>
+      </div>
+      <div>
+        <h3>U sastavu</h3>
+        <ul class="chips">
+          <li>Pevač</li><li>Pevačica</li><li>Klavijature</li><li>Gitara</li>
+          <li>Bas gitara</li><li>Bubanj</li><li>Rasveta i ozvučenje</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="termini" class="section section-alt">
+    <div class="wrap">
+      <h2>Slobodni termini</h2>
+      <p class="lead">Datumi označeni u kalendaru su već zauzeti. Ako je vaš datum slobodan, javite nam se.</p>
+      <div id="calendar" class="calendar" aria-live="polite">Učitavanje kalendara…</div>
+    </div>
+  </section>
+
+  <section id="video" class="section">
+    <div class="wrap">
+      <h2>Video</h2>
+      <div id="video-carousel" class="carousel" role="region" aria-roledescription="carousel" aria-label="Video snimci nastupa">Učitavanje videa…</div>
+    </div>
+  </section>
+
+  <section id="galerija" class="section section-alt">
+    <div class="wrap">
+      <h2>Galerija</h2>
+      <p class="lead">Fotografije i kratki klipovi sa nastupa.</p>
+      <div id="gallery" class="gallery" aria-live="polite">Učitavanje galerije…</div>
+    </div>
+  </section>
+
+  <section id="repertoar" class="section">
+    <div class="wrap narrow">
+      <h2>Repertoar</h2>
+      <p class="lead">Od starih narodnih i starog pop&nbsp;rocka do najnovijih hitova, domaćih i stranih. Zamenite ovaj tekst vašim opisom repertoara.</p>
+    </div>
+  </section>
+
+  <section id="kontakt" class="section section-alt">
+    <div class="wrap narrow center">
+      <h2>Rezervacije</h2>
+      <p class="lead">Pozovite ili pošaljite poruku. Odgovaramo u najkraćem roku.</p>
+      <a class="phone" data-phone href="#">+381 00 000 0000</a>
+      <p class="contact-name" data-contact-name>Ime kontakt osobe</p>
+      <p><a data-email href="#">email@example.com</a></p>
+      <ul class="social">
+        <li><a data-social="facebook" href="#" rel="noopener" target="_blank">Facebook</a></li>
+        <li><a data-social="instagram" href="#" rel="noopener" target="_blank">Instagram</a></li>
+        <li><a data-social="youtube" href="#" rel="noopener" target="_blank">YouTube</a></li>
+        <li><a data-social="tiktok" href="#" rel="noopener" target="_blank">TikTok</a></li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <p>© <span id="year">2026</span> <span data-band>Naziv Benda</span>. Sva prava zadržana.</p>
+</footer>
+
+<dialog id="lightbox" class="lightbox" aria-label="Uvećana slika"><button type="button" class="lb-close" aria-label="Zatvori">×</button><img alt=""></dialog>
+
+<script src="js/videos.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
